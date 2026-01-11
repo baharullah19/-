@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <title>রয়েল টেলিকম</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        /* ===== Global Style ===== */
+        body{
+            margin:0;
+            font-family: Arial, Helvetica, sans-serif;
+            background:#f5f7fa;
+            color:#333;
+        }
+        a{text-decoration:none}
+        h1,h2,h3{margin-top:0}
+
+        /* ===== Header ===== */
+        header{
+            background:#1e3a8a;
+            color:#ffffff;
+            padding:25px 20px;
+            text-align:center;
+        }
+
+        /* ===== Navigation ===== */
+        nav{
+            background:#111827;
+            padding:12px;
+            text-align:center;
+        }
+        nav a{
+            color:#ffffff;
+            margin:0 15px;
+            font-weight:bold;
+        }
+        nav a:hover{color:#93c5fd}
+
+        /* ===== Hero Section ===== */
+        .hero{
+            background:#e0e7ff;
+            padding:60px 20px;
+            text-align:center;
+        }
+        .hero h1{font-size:34px}
+        .hero p{font-size:18px}
+
+        .btn{
+            display:inline-block;
+            background:#1e3a8a;
+            color:#ffffff;
+            padding:12px 28px;
+            border-radius:6px;
+            margin-top:15px;
+        }
+        .btn:hover{background:#0f172a}
+
+        /* ===== Container ===== */
+        .container{
+            max-width:1100px;
+            margin:auto;
+            padding:40px 20px;
+        }
+
+        /* ===== Services ===== */
+        .grid{
+            display:grid;
+            grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+            gap:20px;
+        }
+        .card{
+            background:#ffffff;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 4px 10px rgba(0,0,0,0.08);
+        }
+        .card h3{color:#1e3a8a}
+
+        /* ===== Contact ===== */
+        .contact p{font-size:16px}
+
+        /* ===== Footer ===== */
+        footer{
+            background:#111827;
+            color:#ffffff;
+            text-align:center;
+            padding:20px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>রয়েল টেলিকম </h1>
+    <p>একটি মোবাইল সরঞ্জাম বিক্রয় কেন্দ্র </p>
+</header>
+
+<nav>
+    <a href="#home">হোম</a>
+    <a href="#about">আমাদের সম্পর্কে</a>
+    <a href="#services">সার্ভিস</a>
+    <a href="#contact">যোগাযোগ</a>
+</nav>
+
+<section class="hero" id="home">
+    <h1> রয়েল টেলিকম </h1>
+    <p>আমরা বিশ্বস্ত ও মানসম্মত পন্য বিক্রয় করে থাকি </p>
+    <a href="#contact" class="btn">এখনই যোগাযোগ করুন</a>
+</section>
+
+<section class="container" id="about">
+    <h2>আমাদের সম্পর্কে</h2>
+    <p>
+        রয়েল টেলিকম লি:একটি পেশাদার ব্যবসা প্রতিষ্ঠান। আমরা দীর্ঘদিন ধরে গ্রাহকদের সাথে
+        বিশ্বাস ও সুনামের সাথে কাজ করে যাচ্ছি।
+    </p>
+</section>
+
+<section class="container" id="services">
+    <h2>আমাদের সার্ভিসসমূহ</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Business Consulting</h3>
+            <p>আপনার ব্যবসার উন্নয়নের জন্য সঠিক পরিকল্পনা ও পরামর্শ।</p>
+        </div>
+        <div class="card">
+            <h3>Software Solutions</h3>
+            <p>সকল ধরনে মোবাইল কভার বিক্রয় করা হয় </p>
+        </div>
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>অনলাইনে আপনার ব্র্যান্ড পরিচিতি বৃদ্ধি করার সম্পূর্ণ সমাধান।</p>
+        </div>
+    </div>
+</section>
+
+<section class="container contact" id="contact">
+    <h2>যোগাযোগ</h2>
+    <p>📍 ঠিকানা: আলি টাওয়ার,সোনাইমুড়ী, নোয়াখালী। </p>
+    <p>📞 মোবাইল: 01886080258</p>
+    <p>✉️ ইমেইল: info@yourcompany.com</p>
+</section>
+
+<footer>
+    <p>© 2026 রয়েল টেলিকম Company | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
